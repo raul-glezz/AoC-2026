@@ -1,5 +1,5 @@
 # Advent of Code - Día 4: Perilous Pier
-# Uso: ruby day_4_perilous_pier.rb input.txt
+# Uso: ruby perilous_pier.rb input.txt
 
 # ¿Puede la impresora, repitiendo `p` instrucciones, reproducir el código?
 # Sí, si en cada clase de posiciones i ≡ k (mod p) los colores conocidos coinciden.
