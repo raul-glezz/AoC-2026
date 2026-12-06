@@ -1,5 +1,5 @@
 # Advent of Code - Día 5: Rhythmic Factory
-# Uso: ruby day_5_rhythmic_factory.rb input.txt
+# Uso: ruby rhythmic_factory.rb input.txt
 require "set"
 
 # Convierte cada botón del texto en una función número -> número
