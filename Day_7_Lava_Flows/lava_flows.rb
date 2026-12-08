@@ -1,5 +1,5 @@
 # Advent of Code - Día 7: Lava Flows
-# Uso: ruby dia07.rb input.txt
+# Uso: ruby lava_flows.rb input.txt
 #
 # Una misma ubicación puede aparecer en varias instrucciones, y a veces solo se puede
 # deducir "hacia atrás" (p. ej. si A is +1,+2 from B y A es conocido, B también lo es).
